@@ -15,3 +15,13 @@ function takeString(a,n){
 }
 
 
+// console.log(typeof 12)
+// console.log(typeof "12")
+// console.log(typeof "this a number")
+// console.log(typeof "ten")
+// console.log(typeof Number("it's a number"))
+// console.log(typeof 10/0)
+
+
+let z = "six" * 3;  // expression
+console.log(z);  // statement

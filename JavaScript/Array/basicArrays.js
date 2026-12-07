@@ -35,7 +35,7 @@ function arrsort(){
     result = arr.sort();
     console.log(result);
 }
-arrsort();
+
 
 function iterateArray(){
     let cars = ["BMW","AUDI","TATA","BYD","MAHINDRA"];
@@ -48,5 +48,11 @@ function iterateArray(){
     
 }
 
-iterateArray();
+// spread operator
+function spreadArr(){ 
+    let arr = [10,20,30,"xyz",'abc',true,12.23,undefined,null];
+    console.log(...arr);
 
+}
+
+spreadArr();
