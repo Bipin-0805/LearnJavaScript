@@ -13,12 +13,18 @@ let empty =[];
 let array_2 = new Array(10,20,30,40,50);
 console.log(array_2);
 
-// adding value at the end of the array.
+// Create array using new keyword.
+let array_3 = new Array(5); // it will create an empty array of length 5. Output: [<5 empty items>]
+console.log(array_3);
+
+
+
+// array.push() => adding value at the end of the array.
 
 array_2.push(60);
 console.log(array_2);
 
-// adding value at the start of the array.
+// array.unshift() => adding value at the start of the array.
 array_2.unshift(70);
 console.log(`length of an array is : ${array_2.length} 
 array elements are : ${array_2}`)
@@ -30,7 +36,8 @@ console.log(`length of an array is : ${array_2.length}
 array elements are : ${array_2}`)
 
 console.log("===================================Remove the First Element from an array======================================")
-// shift() => Remove the First Element from an array
+
+// array.shift() => Remove the First Element from an array
 console.log("original array : "+array_2)
 array_2.shift();
 console.log(`length of an array is : ${array_2.length} 
