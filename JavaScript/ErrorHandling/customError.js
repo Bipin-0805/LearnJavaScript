@@ -1,17 +1,19 @@
-function checkAge(){
-    if(age<18){
-        throw new Error("Age should be 18 or above")
+class CustomError extends Error{
+
+    constructor(message){
+        super(message);
+        this.name = "Custom Error Message"
     }
 }
 
-function applyDL(age){
-    console.log("waiting for approval...");
-    try{
-        checkAge(age)
-    }catch(error){
-        console.log(error.message)
-    }
-    console.log("program ends")
-}
+// Usage
 
-applyDL(18)
+try{
+    throw new CustomError("This is a Custom Error")
+}catch(error){
+
+    console.error(error.name);
+    console.error(error.message);
+   
+
+}
